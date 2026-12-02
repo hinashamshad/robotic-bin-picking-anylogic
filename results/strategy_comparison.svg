@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="42" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="bold">AnyLogic 配对策略实验（20次重复；均值±样本标准差）</text>
+<text x="340" y="106" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="bold">夹爪更换次数（次）</text>
+<line x1="115" y1="352" x2="565" y2="352" stroke="#555"/>
+<line x1="115" y1="132" x2="115" y2="352" stroke="#555"/>
+<line x1="115" y1="352.0" x2="565" y2="352.0" stroke="#d9dee3"/>
+<text x="106" y="357.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">0</text>
+<line x1="115" y1="297.0" x2="565" y2="297.0" stroke="#d9dee3"/>
+<text x="106" y="302.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">92</text>
+<line x1="115" y1="242.0" x2="565" y2="242.0" stroke="#d9dee3"/>
+<text x="106" y="247.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">183</text>
+<line x1="115" y1="187.0" x2="565" y2="187.0" stroke="#d9dee3"/>
+<text x="106" y="192.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">275</text>
+<line x1="115" y1="132.0" x2="565" y2="132.0" stroke="#d9dee3"/>
+<text x="106" y="137.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">366</text>
+<rect x="210" y="172.2" width="88" height="179.8" fill="#3978A8"/>
+<line x1="254.0" y1="165.6" x2="254.0" y2="178.9" stroke="#202830" stroke-width="2"/><line x1="245.0" y1="165.6" x2="263.0" y2="165.6" stroke="#202830" stroke-width="2"/><line x1="245.0" y1="178.9" x2="263.0" y2="178.9" stroke="#202830" stroke-width="2"/>
+<text x="254.0" y="375" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">A 最小检测时间</text>
+<text x="254.0" y="164.2" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">299.4 ± 11.1</text>
+<rect x="415" y="233.7" width="88" height="118.3" fill="#D17B32"/>
+<line x1="459.0" y1="226.7" x2="459.0" y2="240.7" stroke="#202830" stroke-width="2"/><line x1="450.0" y1="226.7" x2="468.0" y2="226.7" stroke="#202830" stroke-width="2"/><line x1="450.0" y1="240.7" x2="468.0" y2="240.7" stroke="#202830" stroke-width="2"/>
+<text x="459.0" y="375" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">B 最小夹爪更换</text>
+<text x="459.0" y="225.7" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">197.1 ± 11.7</text>
+<text x="920" y="106" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="bold">平均拣取周期（秒/件）</text>
+<line x1="695" y1="352" x2="1145" y2="352" stroke="#555"/>
+<line x1="695" y1="132" x2="695" y2="352" stroke="#555"/>
+<line x1="695" y1="352.0" x2="1145" y2="352.0" stroke="#d9dee3"/>
+<text x="686" y="357.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">0</text>
+<line x1="695" y1="297.0" x2="1145" y2="297.0" stroke="#d9dee3"/>
+<text x="686" y="302.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">7</text>
+<line x1="695" y1="242.0" x2="1145" y2="242.0" stroke="#d9dee3"/>
+<text x="686" y="247.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">13</text>
+<line x1="695" y1="187.0" x2="1145" y2="187.0" stroke="#d9dee3"/>
+<text x="686" y="192.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">20</text>
+<line x1="695" y1="132.0" x2="1145" y2="132.0" stroke="#d9dee3"/>
+<text x="686" y="137.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">26</text>
+<rect x="790" y="168.3" width="88" height="183.7" fill="#3978A8"/>
+<line x1="834.0" y1="165.6" x2="834.0" y2="171.0" stroke="#202830" stroke-width="2"/><line x1="825.0" y1="165.6" x2="843.0" y2="165.6" stroke="#202830" stroke-width="2"/><line x1="825.0" y1="171.0" x2="843.0" y2="171.0" stroke="#202830" stroke-width="2"/>
+<text x="834.0" y="375" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">A 最小检测时间</text>
+<text x="834.0" y="160.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">21.8 ± 0.3</text>
+<rect x="995" y="178.9" width="88" height="173.1" fill="#D17B32"/>
+<line x1="1039.0" y1="176.4" x2="1039.0" y2="181.4" stroke="#202830" stroke-width="2"/><line x1="1030.0" y1="176.4" x2="1048.0" y2="176.4" stroke="#202830" stroke-width="2"/><line x1="1030.0" y1="181.4" x2="1048.0" y2="181.4" stroke="#202830" stroke-width="2"/>
+<text x="1039.0" y="375" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">B 最小夹爪更换</text>
+<text x="1039.0" y="170.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">20.5 ± 0.3</text>
+<text x="340" y="441" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="bold">成功拣取吞吐量（件/小时）</text>
+<line x1="115" y1="687" x2="565" y2="687" stroke="#555"/>
+<line x1="115" y1="467" x2="115" y2="687" stroke="#555"/>
+<line x1="115" y1="687.0" x2="565" y2="687.0" stroke="#d9dee3"/>
+<text x="106" y="692.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">0</text>
+<line x1="115" y1="632.0" x2="565" y2="632.0" stroke="#d9dee3"/>
+<text x="106" y="637.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">50</text>
+<line x1="115" y1="577.0" x2="565" y2="577.0" stroke="#d9dee3"/>
+<text x="106" y="582.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">99</text>
+<line x1="115" y1="522.0" x2="565" y2="522.0" stroke="#d9dee3"/>
+<text x="106" y="527.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">149</text>
+<line x1="115" y1="467.0" x2="565" y2="467.0" stroke="#d9dee3"/>
+<text x="106" y="472.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">199</text>
+<rect x="210" y="513.3" width="88" height="173.7" fill="#3978A8"/>
+<line x1="254.0" y1="509.6" x2="254.0" y2="517.0" stroke="#202830" stroke-width="2"/><line x1="245.0" y1="509.6" x2="263.0" y2="509.6" stroke="#202830" stroke-width="2"/><line x1="245.0" y1="517.0" x2="263.0" y2="517.0" stroke="#202830" stroke-width="2"/>
+<text x="254.0" y="710" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">A 最小检测时间</text>
+<text x="254.0" y="505.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">157.0 ± 3.3</text>
+<rect x="415" y="504.5" width="88" height="182.5" fill="#D17B32"/>
+<line x1="459.0" y1="500.6" x2="459.0" y2="508.5" stroke="#202830" stroke-width="2"/><line x1="450.0" y1="500.6" x2="468.0" y2="500.6" stroke="#202830" stroke-width="2"/><line x1="450.0" y1="508.5" x2="468.0" y2="508.5" stroke="#202830" stroke-width="2"/>
+<text x="459.0" y="710" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">B 最小夹爪更换</text>
+<text x="459.0" y="496.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">164.9 ± 3.6</text>
+<text x="920" y="441" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="bold">平均订单完成时间（秒/单）</text>
+<line x1="695" y1="687" x2="1145" y2="687" stroke="#555"/>
+<line x1="695" y1="467" x2="695" y2="687" stroke="#555"/>
+<line x1="695" y1="687.0" x2="1145" y2="687.0" stroke="#d9dee3"/>
+<text x="686" y="692.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">0</text>
+<line x1="695" y1="632.0" x2="1145" y2="632.0" stroke="#d9dee3"/>
+<text x="686" y="637.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">435</text>
+<line x1="695" y1="577.0" x2="1145" y2="577.0" stroke="#d9dee3"/>
+<text x="686" y="582.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">870</text>
+<line x1="695" y1="522.0" x2="1145" y2="522.0" stroke="#d9dee3"/>
+<text x="686" y="527.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">1305</text>
+<line x1="695" y1="467.0" x2="1145" y2="467.0" stroke="#d9dee3"/>
+<text x="686" y="472.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12">1740</text>
+<rect x="790" y="531.4" width="88" height="155.6" fill="#3978A8"/>
+<line x1="834.0" y1="500.6" x2="834.0" y2="562.2" stroke="#202830" stroke-width="2"/><line x1="825.0" y1="500.6" x2="843.0" y2="500.6" stroke="#202830" stroke-width="2"/><line x1="825.0" y1="562.2" x2="843.0" y2="562.2" stroke="#202830" stroke-width="2"/>
+<text x="834.0" y="710" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">A 最小检测时间</text>
+<text x="834.0" y="523.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">1230.7 ± 243.6</text>
+<rect x="995" y="567.9" width="88" height="119.1" fill="#D17B32"/>
+<line x1="1039.0" y1="543.7" x2="1039.0" y2="592.0" stroke="#202830" stroke-width="2"/><line x1="1030.0" y1="543.7" x2="1048.0" y2="543.7" stroke="#202830" stroke-width="2"/><line x1="1030.0" y1="592.0" x2="1048.0" y2="592.0" stroke="#202830" stroke-width="2"/>
+<text x="1039.0" y="710" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14">B 最小夹爪更换</text>
+<text x="1039.0" y="559.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="13">941.9 ± 191.0</text>
+</svg>

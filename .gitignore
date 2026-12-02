@@ -1,0 +1,27 @@
+# AnyLogic generated build/runtime files
+anylogic-model/**/model/
+anylogic-model/**/output/
+anylogic-model/**/temp/
+anylogic-model/**/bin/
+anylogic-model/**/build/
+anylogic-model/**/debug.log
+anylogic-model/**/*.autosave
+anylogic-model/**/*.bak
+
+# Publisher PDF supplied for course use; cite the DOI in a public repository
+Robotic bin picking with adaptive detection time & multi-gripper coordination .pdf
+
+# Local presentation build intermediates (including draft decks)
+.presentation-build/
+.chart-data-*/
+presentation/
+.translation-build/
+tmp/
+documentation/chinese_translation_*.md
+documentation/chinese_translation_*.docx
+
+# Common editor and OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

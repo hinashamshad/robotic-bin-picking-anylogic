@@ -1,0 +1,33 @@
+parameter,value,unit,source_status,notes
+model_time_unit,seconds,,paper verified,AnyLogic model time unit
+robot,UR5e,,paper verified,Equipment described in system setup
+vision_system,Pickit M-HD2,,paper verified,Stationary 3D vision system
+grippers,"Soft Robotics mGrip P2; Robotiq FT-85; Robotiq EPick",,paper verified,Soft two-finger; parallel two-finger; vacuum
+sku_supply,always available,,paper verified,AS/RS itself excluded from simulated scope
+order_tote_positions,3,positions,paper verified,Separate order tote flow
+tool_exchange_time,10,seconds,paper verified,Applied when exchange is needed
+pick_and_transfer_time,8,seconds,paper verified,Item pick and transfer
+post_process_return_idle,2.5,seconds,paper verified,Per-cycle post-processing/return
+virtual_items,500,items,paper verified,Synthetic dataset count
+lab_test_repetitions,50,tests per gripper and tote occupancy,paper verified,10 series × 5 repetitions described
+detection_modes,"fast; normal; slow",,paper verified,Test factors
+tote_occupancy,"1/3; 2/3; 3/3",,paper verified,Test factors
+source_arrival_rate,0.05,entities per second,student assumption,Custom DES uses exponential interarrival time with a 20-second mean; visible Source block retains a 0.05/s demonstration rate
+conveyor_travel_time,5,seconds,student assumption,Used as the input travel delay in the custom DES and visible flow; not reported by the article
+conveyor_delay_capacity,100,entities,student implementation setting,Increased after a smoke run exposed a source output-port blockage; not an article parameter
+station_baseline_delay,10.5,seconds,derived from paper inputs,Current delay is 8 s pick/transfer + 2.5 s return; it excludes detection and conditional TES exchange
+detection_mean_sd,,seconds,not fully tabulated,Fast/slow means approximated from Figure 4; normal means interpolated; per-SKU detection variation is a student uniform ±10 percent factor
+pick_success_probability,"fast:[0.65,0.72,0.88]; normal:[0.78,0.85,0.94]; slow:[0.90,0.94,0.98]",probability,student assumption,Order within each row is two-finger soft vacuum; not empirical probabilities from the paper
+failure_retry_or_reject_rule,one retry then mark failed,rule,student assumption,Failed SKU remains unfulfilled; its order is not fully fulfilled
+simulation_horizon,600 pick requests per replication,items,student experiment design,Finite single-station batch; 60 orders with 10 items each
+warmup_period,0,seconds,student experiment design,Finite-run batch experiment rather than steady-state warm-up analysis
+random_seed,"2025-2044 (20 paired seeds)",integer,student experiment setting,Each seed generates the same SKU inputs for policies A and B
+order_size,10,picks per order,student assumption,Paper does not specify the order size used in this student experiment
+order_tote_slots,3,simultaneous orders,paper verified,Three tote positions; a position is reused after all ten picks assigned to that order are processed
+sku_gripper_compatibility,"1, 2, or 3 compatible grippers with equal category probability",,student assumption,Each item's compatible subset is sampled uniformly within its category
+occupancy_level_mix,"1/3, 2/3, 3/3 with equal probability",,student assumption,Occupancy level maps to fast, normal, or slow detection respectively
+strategy_A,select compatible gripper with shortest sampled detection time,,student implementation,Minimum-detection heuristic
+strategy_B,reuse mounted gripper when compatible; otherwise shortest detection among compatible,,student implementation,Minimum-exchange heuristic; local rule not global optimization
+experiment_replications,20,paired replications,student experiment setting,Two strategies use common random inputs within each seed
+experiment_outputs,"exchange count; picks; failures; cycle; throughput; utilization; waiting; detection; order completion; makespan",,student experiment outputs,Raw rows are saved in results/anylogic_strategy_comparison.csv
+experiment_engine,Main startup Java custom discrete-event logic,,student implementation,Visible five-block process flow is a separate architecture/smoke illustration and does not calculate policy metrics
