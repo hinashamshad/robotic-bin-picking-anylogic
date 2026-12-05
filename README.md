@@ -2,7 +2,11 @@
 
 Course project based on Jakob Marolt, Primož Bencak, Suhaib Mambayil and Tone Lerher (2025), “Robotic Bin Picking with Adaptive Detection Time and Multi-Gripper Coordination,” *IFAC-PapersOnLine* 59(10), 1998–2003. DOI: 10.1016/j.ifacol.2025.09.336.
 
-## Current deliverables
+## Reproducible simulation reconstruction
+
+The [reconstruction](reconstruction/README.md) includes the AnyLogic model, a standalone Java event engine, a 500-item synthetic dataset, and results from 30 paired replications. Start with the [run guide](reconstruction/documentation/User_Guide.md) or the [validation report](reconstruction/documentation/Validation_Report.md). The reconstruction's published CSVs come from its standalone kernel. Native AnyLogic execution of the reconstruction remains unverified.
+
+## Earlier implementation
 
 - `research-paper/README.md` — paper citation and source attribution. The publisher PDF is not included.
 - `anylogic-model/RoboticBinPicking/RoboticBinPicking.alp` — native AnyLogic 8.9.10 model. Main's startup Java code runs a finite paired discrete-event comparison of two gripper policies and writes 20 replications per policy to CSV. Each replication has 600 SKU picks, 60 ten-item orders and three reusable tote positions. The visible Source → Delay → Queue → Delay → Sink Process Modeling flow remains an architecture/smoke-flow illustration; it does not generate the paired strategy metrics.

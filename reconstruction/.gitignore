@@ -1,0 +1,17 @@
+# Presentation files and Office lock files
+*.ppt
+*.pptx
+*.pptm
+*.pot
+*.potx
+*.potm
+~$*
+
+# Local build products and caches
+*.class
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db

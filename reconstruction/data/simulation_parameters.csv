@@ -1,0 +1,34 @@
+parameter,value,unit,source,status
+gripperExchangeTime,10.0,s,Section 4.2,reported
+pickTransferTime,8.0,s,Section 4.2,reported
+returnToIdleTime,2.5,s,Section 4.2,reported
+numVirtualItems,500,items,Section 3.2,reported
+numGripperTypes,3,-,Section 3.1,reported
+numDetectionModes,3,-,Section 2 / 3.1,reported
+numOccupancyLevels,3,-,Section 3.1,reported
+numStrategies,2,-,Section 3.4,reported
+compatibilityShare,1/3 each,-,Section 3.2 (uniform),reported
+numOrderSlots,3,positions,Figures 1-2,reported (figure)
+successDenominator,20.0,items,-,assumption
+occupancyTimeFactor,0.90/1.00/1.10,-,-,assumption
+occupancyProbability,1/3 each,-,-,assumption
+minDetectionTime,0.1,s,-,assumption (physical validity)
+exchangePhaseSplit,25%/50%/25%,-,-,assumption (animation/state statistics only)
+pickPhaseSplit,25%/50%/25%,-,-,assumption (animation/state statistics only)
+selectPickPointTime,0.0,s,-,assumption (not reported)
+skuConveyorSpeed,0.5,m/s,-,assumption
+inboundLength,6.0,m,-,assumption
+returnLength,6.0,m,-,assumption
+totePitch,0.8,m,-,assumption
+maxTotesInbound,3,totes,Figure 1 (three totes at the station),assumption
+releaseToteAfterGrasp,true,-,-,assumption
+orderConveyorSpeed,0.5,m/s,-,assumption
+orderEntryDistance,1.0,m,-,assumption
+orderSlotPitch,0.8,m,-,assumption
+orderExitTime,3.0,s,-,assumption
+numOrders,1000,orders,-,assumption (run length)
+orderSize,1-5,items (uniform),-,assumption
+orderArrivalMode,BACKLOG,-,-,assumption (backlog = makespan objective of Section 2)
+initialGripper,AUTO,-,-,assumption
+detectionRetryEnabled,false,-,-,extension (off in baseline)
+replications,30,runs,-,choice

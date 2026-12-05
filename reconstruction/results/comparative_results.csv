@@ -1,0 +1,27 @@
+metric,description,unit,strategy,n_reps,mean,sd,ci95_low,ci95_high,paper_table1,abs_diff_vs_paper,pct_diff_vs_paper
+avg_item_cycle_time_s,Average item cycle time (makespan / items picked),s,MIN_DETECTION_TIME,30,20.7887,0.1567,20.7302,20.8472,39.3100,-18.5213,-47.1161
+avg_item_cycle_time_s,Average item cycle time (makespan / items picked),s,MIN_GRIPPER_EXCHANGES,30,18.3375,0.1187,18.2932,18.3818,38.1700,-19.8325,-51.9584
+avg_robot_cycle_time_s,Average robot cycle per item,s,MIN_DETECTION_TIME,30,20.7885,0.1561,20.7302,20.8468,,,
+avg_robot_cycle_time_s,Average robot cycle per item,s,MIN_GRIPPER_EXCHANGES,30,18.3375,0.1192,18.2930,18.3820,,,
+orders_per_hour,Completed orders per hour,1/h,MIN_DETECTION_TIME,30,57.8487,0.9109,57.5086,58.1888,94.3000,-36.4513,-38.6546
+orders_per_hour,Completed orders per hour,1/h,MIN_GRIPPER_EXCHANGES,30,65.5804,0.9971,65.2081,65.9528,91.6000,-26.0196,-28.4056
+items_per_hour,Picked items per hour,1/h,MIN_DETECTION_TIME,30,173.1809,1.3095,172.6919,173.6699,,,
+items_per_hour,Picked items per hour,1/h,MIN_GRIPPER_EXCHANGES,30,196.3272,1.2698,195.8530,196.8013,,,
+gripper_exchanges,Number of gripper exchanges,count,MIN_DETECTION_TIME,30,1918.7000,42.6632,1902.7693,1934.6307,1320.0000,598.7000,45.3561
+gripper_exchanges,Number of gripper exchanges,count,MIN_GRIPPER_EXCHANGES,30,997.6000,26.7086,987.6268,1007.5732,970.0000,27.6000,2.8454
+exchanges_per_pick,Gripper exchanges per picked item,-,MIN_DETECTION_TIME,30,0.6408,0.0126,0.6361,0.6455,,,
+exchanges_per_pick,Gripper exchanges per picked item,-,MIN_GRIPPER_EXCHANGES,30,0.3332,0.0087,0.3300,0.3364,,,
+avg_detection_time_s,Average detection time,s,MIN_DETECTION_TIME,30,3.8766,0.0581,3.8549,3.8983,3.9100,-0.0334,-0.8541
+avg_detection_time_s,Average detection time,s,MIN_GRIPPER_EXCHANGES,30,4.5017,0.0767,4.4730,4.5303,4.2900,0.2117,4.9340
+total_exchange_time_s,Total gripper exchange time,s,MIN_DETECTION_TIME,30,19187.0000,426.6320,19027.6930,19346.3070,,,
+total_exchange_time_s,Total gripper exchange time,s,MIN_GRIPPER_EXCHANGES,30,9976.0000,267.0865,9876.2683,10075.7317,,,
+makespan_s,Order preparation makespan,s,MIN_DETECTION_TIME,30,62246.1133,975.3214,61881.9223,62610.3043,,,
+makespan_s,Order preparation makespan,s,MIN_GRIPPER_EXCHANGES,30,54906.7371,838.0404,54593.8077,55219.6666,,,
+robot_utilization,Robot utilisation,-,MIN_DETECTION_TIME,30,0.9998,0.0000,0.9998,0.9998,,,
+robot_utilization,Robot utilisation,-,MIN_GRIPPER_EXCHANGES,30,0.9997,0.0000,0.9997,0.9997,,,
+tote_wait_time_s,Robot waiting for SKU tote (total),s,MIN_DETECTION_TIME,30,12.0000,0.0000,12.0000,12.0000,,,
+tote_wait_time_s,Robot waiting for SKU tote (total),s,MIN_GRIPPER_EXCHANGES,30,12.0000,0.0000,12.0000,12.0000,,,
+avg_order_flow_time_s,Average order flow time,s,MIN_DETECTION_TIME,30,179.9758,2.9395,178.8782,181.0734,,,
+avg_order_flow_time_s,Average order flow time,s,MIN_GRIPPER_EXCHANGES,30,157.9761,2.5287,157.0318,158.9203,,,
+items_per_hour_vs_paper_orders_per_hour,Picked items per hour compared with the paper's 'orders per hour' row (see Validation_Report),1/h,MIN_DETECTION_TIME,30,173.1809,1.3095,172.6919,173.6699,94.3000,78.8809,83.6489
+items_per_hour_vs_paper_orders_per_hour,Picked items per hour compared with the paper's 'orders per hour' row (see Validation_Report),1/h,MIN_GRIPPER_EXCHANGES,30,196.3272,1.2698,195.8530,196.8013,91.6000,104.7272,114.3310
